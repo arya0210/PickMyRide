@@ -1,0 +1,303 @@
+/* 🌐 GENERAL CONTAINER */
+.price-container {
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  min-height: 100vh;
+  text-align: center;
+  font-family: "Poppins", sans-serif;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-top: 40px;
+}
+
+/* 🌟 TITLE */
+.title {
+  font-family: 'Poppins', sans-serif;
+  font-size: 3.2rem;
+  font-weight: 800;
+  color: #ff7300; /* bright orange */
+  margin-bottom: 2rem;
+  text-align: center;
+  letter-spacing: 1px;
+
+  /* Tight glow (no spread, no blur) */
+  text-shadow:
+    0 0 2px #ff7300,
+    0 0 2px #ff7300;
+}
+
+
+/* 📍 PICKUP & DROP SECTION AS MINI TABLE */
+.pickup-drop-card {
+  background: #ffffff78;
+  border-radius: 15px;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
+  width: 90%;
+  max-width: 550px;
+  margin-bottom: 30px;
+  color: #07176a;
+  font-weight: 600;
+  overflow: hidden;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.pickup-drop-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+.pickup-drop-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.pickup-drop-table td {
+  padding: 15px 20px;
+  font-size: 1.3rem;
+  color: #07176a;
+}
+
+.pickup-drop-table tr + tr {
+  border-top: 2px solid #0a5c9b;
+}
+
+.pickup-drop-label {
+  font-weight: normal;
+  color: #043b6b;
+  margin-right: 10px;
+  text-align: left;
+  float: left;
+  font-size: 1.3rem;
+}
+
+/* 💸 PRICE TABLE */
+.price-table {
+  width: 90%;
+  max-width: 650px;
+  border-collapse: collapse;
+  background-color: #ffffff78;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
+  margin-bottom: 30px;
+  font-family: "Roboto", sans-serif;
+}
+
+.price-table th {
+  background-color: #084c91;
+  color: #ffffff78;
+  padding: 15px;
+  font-size: 1.1rem;
+  text-align: center;
+  letter-spacing: 0.5px;
+}
+
+.price-table td {
+  padding: 12px;
+  font-size: 1.1rem;
+  font-weight: 500;
+  color: #07176a;
+  text-align: center;
+  border-bottom: 1px solid #0a5c9b;
+}
+
+.price-table tr:last-child td {
+  border-bottom: none;
+}
+
+.price-table tr {
+  background-color: #ffffff40;
+}
+
+.price-table tr.highlight {
+  background-color: #e8ffd8;
+  border-left: 6px solid #09ff00;
+}
+
+/* 🚗 VEHICLE IMAGE & NAME */
+.vehicle-img {
+  width: 65px;
+  height: 65px;
+  object-fit: contain;
+}
+
+.vehicle-name {
+  margin-top: 5px;
+  text-transform: capitalize;
+  font-weight: 500;
+  color: #07176a;
+}
+
+/* 🎯 BOOK RIDE BUTTON */
+.book-btn {
+  padding: 1rem 3rem;
+  background: #00b32d;
+  color: white;
+  border: 2px solid #000;
+  border-radius: 25px;
+  font-size: 1.3rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.3s;
+  margin-bottom: 15px;
+  box-shadow: 0 0 10px #000, 0 0 15px #00ff40;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  position: relative;
+  overflow: hidden;
+}
+
+.book-btn:hover {
+  background: #00b32d;
+  box-shadow: 0 0 15px #000, 0 0 20px #00ff40, 0 0 40px #00ff40;
+  transform: translateY(-3px);
+}
+
+.book-btn:hover::after {
+  content: "";
+  position: absolute;
+  top: -50%;
+  left: -50%;
+  width: 200%;
+  height: 200%;
+  background: radial-gradient(circle, rgba(0,255,100,0.3) 0%, transparent 70%);
+  animation: pulseGlow 1.5s infinite;
+}
+
+.book-logo {
+  width: 1.8cm;
+  height: 1.8cm;
+  object-fit: contain;
+}
+
+.book-text {
+  font-size: 1.3rem;
+  font-weight: 700;
+}
+
+/* 🔙 BACK BUTTON */
+.back-btn {
+  margin-top: 1rem;
+  background: #000;
+  color: white;
+  font-size: 1.1rem;
+  padding: 0.8rem 2rem;
+  border: 2px solid #00ff40; /* green outline border */
+  border-radius: 20px;
+  cursor: pointer;
+  transition: all 0.3s ease-in-out;
+  box-shadow: 0 0 10px #000, 0 0 15px #00ff40;
+  position: relative;
+  overflow: hidden;
+}
+
+.back-btn:hover {
+  background: #000;
+  box-shadow: 0 0 15px #000, 0 0 20px #00ff40, 0 0 35px #00ff40;
+  transform: scale(1.05) translateY(-2px); /* slight increase in size */
+}
+
+.back-btn:hover::after {
+  content: "";
+  position: absolute;
+  top: -50%;
+  left: -50%;
+  width: 200%;
+  height: 200%;
+  background: radial-gradient(circle, rgba(0,255,100,0.2) 0%, transparent 70%);
+  animation: pulseGlow 1.5s infinite;
+}
+
+/* ✨ RESPONSIVE DESIGN */
+@media (max-width: 600px) {
+  .title {
+    font-size: 1.8rem;
+  }
+
+  .pickup-drop-table td {
+    font-size: 1.1rem;
+    padding: 10px;
+  }
+
+  .price-table th,
+  .price-table td {
+    font-size: 1rem;
+  }
+
+  .book-btn {
+    font-size: 1.1rem;
+    padding: 0.8rem 2rem;
+  }
+
+  .back-btn {
+    font-size: 1rem;
+    padding: 0.7rem 1.5rem;
+  }
+}
+
+/* 🏢 COMPANY LOGO */
+.company-logo {
+  width: 2cm;
+  height: 2cm;
+  object-fit: contain;
+}
+
+/* 🌟 Blue Glow for Tables */
+.pickup-drop-card,
+.price-table {
+  border: 2px solid rgba(8, 76, 145, 0.7);
+  box-shadow: 0 0 12px rgba(8, 76, 145, 0.4), 0 0 20px rgba(8, 76, 145, 0.25);
+  transition: box-shadow 0.3s ease-in-out, transform 0.3s ease-in-out;
+}
+
+.pickup-drop-card:hover,
+.price-table:hover {
+  box-shadow: 0 0 20px rgba(8, 76, 145, 0.9), 0 0 40px rgba(8, 76, 145, 0.6);
+  transform: scale(1.01);
+}
+
+/* 💫 Vehicle Icons & Company Logo Glow */
+.vehicle-img {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  filter: drop-shadow(0 0 8px rgba(0, 255, 150, 0.6));
+}
+
+.vehicle-img:hover {
+  transform: scale(1.1);
+  filter: drop-shadow(0 0 15px rgba(0, 255, 120, 0.9))
+          drop-shadow(0 0 25px rgba(0, 255, 100, 0.6));
+}
+
+.company-logo,
+.company-circle {
+  width: 2cm;
+  height: 2cm;
+  object-fit: contain;
+  border-radius: 50%;
+  transition: transform 0.3s ease, filter 0.3s ease;
+  filter: drop-shadow(0 0 8px rgba(255, 200, 0, 0.6));
+  animation: logoPulse 2s infinite ease-in-out;
+}
+
+.company-logo:hover,
+.company-circle:hover {
+  transform: scale(1.1);
+  filter: drop-shadow(0 0 15px rgba(255, 230, 0, 0.9))
+          drop-shadow(0 0 30px rgba(255, 200, 0, 0.7));
+}
+
+@keyframes pulseGlow {
+  0% { opacity: 0.7; transform: scale(1); }
+  50% { opacity: 0.4; transform: scale(1.2); }
+  100% { opacity: 0.7; transform: scale(1); }
+}
+
+@keyframes logoPulse {
+  0% { filter: drop-shadow(0 0 8px rgba(255, 200, 0, 0.6)); }
+  50% { filter: drop-shadow(0 0 15px rgba(255, 230, 0, 0.8)); }
+  100% { filter: drop-shadow(0 0 8px rgba(255, 200, 0, 0.6)); }
+}
